@@ -1,0 +1,391 @@
+/**
+ * @name Monochrome Depression
+ * @author BroJustChill
+ * @version 1.1.0
+ * @description A dark monochrome customization
+ * @invite u4Ac93Hz3v
+ * @source https://github.com/puckzxz/NotAnotherAnimeTheme
+ */
+
+/* Base theme: NotAnotherAnimeTheme v3.2 */
+@import url("https://puckzxz.github.io/NotAnotherAnimeTheme/build/v3/naat.v3.css");
+
+/*
+ * MONOCHROME DEPRESSION — CONFIGURATION
+ * Designed for Discord's Dark appearance.
+ */
+
+:root {
+  /* Main background */
+  --theme-background-image: url("https://img.wallpapic.com/i0097-711-45/thumb/depressivnye-cherno-belye-monohromnye-iskusstvo-oboi.jpg");
+  --main-theme-color: rgb(185, 185, 185);
+  --theme-transparency: rgba(5, 5, 5, 0.78);
+
+  /* Discord Home / Direct Messages icon */
+  --home-icon-image: url("https://vsthemes.org/uploads/posts/2025-10/9e8f6e4fd6_3584893295.gif");
+  --home-icon-image-position: center center;
+  --home-icon-image-zoom: 100%;
+
+  /* Layout */
+  --server-listing-width: 62px;
+  --font-size: 100%;
+
+  /* Mentions — neutral grey */
+  --mention-color: rgba(220, 220, 220, 0.07);
+  --mention-sider: rgba(190, 190, 190, 0.85);
+  --mention-hover-color: rgba(220, 220, 220, 0.11);
+
+  /* Hover and selected states */
+  --category-hover-color: rgb(205, 205, 205);
+  --text-voice-channel-color: rgb(165, 165, 165);
+  --text-voice-channel-hover-color: rgb(235, 235, 235);
+  --text-voice-channel-selected-text-color: rgb(245, 245, 245);
+  --unread-text-channel-color: rgb(235, 235, 235);
+  --unread-text-channel-bubble-color: rgb(175, 175, 175);
+
+  /* Popouts */
+  --small-user-popout-background-image: var(--theme-background-image);
+  --small-user-popout-background-transparency: rgba(0, 0, 0, 0.62);
+  --small-user-popout-background-image-position: center;
+  --big-user-popout-background-image: var(--theme-background-image);
+  --big-user-popout-background-transparency: rgba(0, 0, 0, 0.62);
+  --big-user-popout-background-image-position: center;
+
+  /* Chat surfaces */
+  --message-box-transparency: rgba(8, 8, 8, 0.72);
+  --embed-background-transparency: rgba(18, 18, 18, 0.72);
+  --code-markup-background-color: rgba(0, 0, 0, 0.58);
+  --code-markup-border: 1px solid rgba(255, 255, 255, 0.07);
+
+  /* Menus */
+  --context-menu-transparency: rgba(12, 12, 12, 0.94);
+  --emoji-menu-background-color: rgba(8, 8, 8, 0.94);
+  --emoji-menu-sider-background-color: rgba(0, 0, 0, 0);
+  --emoji-menu-server-header-background-color: rgba(0, 0, 0, 0.96);
+  --emoji-menu-bottom-bar-background-color: rgb(8, 8, 8);
+  --emoji-menu-search-bar-background-color: rgba(255, 255, 255, 0.07);
+
+  /* Search */
+  --message-search-menu-background-color: rgba(8, 8, 8, 0.96);
+  --message-search-container-background-color: rgba(12, 12, 12, 0.88);
+  --message-search-result-background-color: rgba(255, 255, 255, 0.045);
+
+  /* Buttons and controls */
+  --video-screen-button-background-color: rgba(210, 210, 210, 0.12);
+  --video-screen-button-foreground-color: rgb(235, 235, 235);
+  --video-screen-button-background-hovor-color: rgba(230, 230, 230, 0.2);
+  --video-screen-button-foreground-hovor-color: white;
+  --message-hover-buttons-background: rgba(255, 255, 255, 0.08);
+  --add-discover-icon-transparency: rgba(255, 255, 255, 0.09);
+  --add-discover-icon-color: rgb(205, 205, 205);
+
+  /* Scrollbar */
+  --scrollbar-color: rgba(220, 220, 220, 0.22);
+
+  /* Dividers and new messages */
+  --unread-message-divider-color: rgb(185, 185, 185);
+  --new-messages-bar-background-color: rgb(105, 105, 105);
+  --new-messages-bar-font-color: rgb(255, 255, 255);
+
+  /* Folders */
+  --folder-background-color: rgba(55, 55, 55, 0.8);
+  --expanded-folder-background-color: rgba(25, 25, 25, 0.35);
+
+  /* Reactions */
+  --reaction-emoji-background-color: rgba(255, 255, 255, 0.035);
+  --reaction-emoji-border-color: 1px solid rgba(255, 255, 255, 0.08);
+  --reaction-emoji-hover-background-color: rgba(255, 255, 255, 0.1);
+  --reaction-emoji-hover-border-color: rgba(255, 255, 255, 0.18);
+
+  /* Roles */
+  --member-listing-role-color: rgb(190, 190, 190);
+}
+
+/* Overall monochrome polish */
+.theme-dark {
+  --background-primary: rgba(8, 8, 8, 0.76);
+  --background-secondary: rgba(12, 12, 12, 0.82);
+  --background-secondary-alt: rgba(17, 17, 17, 0.86);
+  --background-tertiary: rgba(5, 5, 5, 0.9);
+  --background-floating: rgba(10, 10, 10, 0.97);
+  --background-modifier-hover: rgba(255, 255, 255, 0.055);
+  --background-modifier-active: rgba(255, 255, 255, 0.085);
+  --background-modifier-selected: rgba(255, 255, 255, 0.075);
+  --background-modifier-accent: rgba(255, 255, 255, 0.09);
+  --text-normal: #dedede;
+  --text-muted: #929292;
+  --header-primary: #f0f0f0;
+  --header-secondary: #b7b7b7;
+  --interactive-normal: #a8a8a8;
+  --interactive-hover: #ededed;
+  --interactive-active: #ffffff;
+  --interactive-muted: #555555;
+  --channels-default: #a0a0a0;
+  --channel-icon: #858585;
+  --scrollbar-thin-thumb: rgba(210, 210, 210, 0.2);
+  --scrollbar-thin-track: transparent;
+}
+
+/* Subtle depth, restrained borders and rounded surfaces */
+[class*="sidebar_"],
+[class*="chat_"],
+[class*="members_"],
+[class*="container_"][class*="themed_"],
+[class*="content_"] {
+  border-color: rgba(255, 255, 255, 0.045);
+}
+
+[class*="messagesWrapper_"],
+[class*="membersWrap_"],
+[class*="container_"][class*="themed_"] {
+  background-color: rgba(7, 7, 7, 0.38);
+}
+
+[class*="message_"]:hover {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+[class*="message_"] [class*="buttons_"] {
+  background: rgba(12, 12, 12, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+}
+
+[class*="channel_"]:hover,
+[class*="interactive_"]:hover {
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+button,
+[class*="button_"],
+[class*="lookFilled_"] {
+  transition: background-color 160ms ease, border-color 160ms ease, opacity 160ms ease;
+}
+
+/* Neutral selection */
+::selection {
+  color: #fff;
+  background: rgba(180, 180, 180, 0.35);
+}
+
+/* Keep the interface subdued without obscuring text */
+[class*="scrollbar"]::-webkit-scrollbar-thumb {
+  background-color: rgba(210, 210, 210, 0.2);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ==========================================================
+   DM RECIPIENT PROFILE SIDEBAR
+   This targets the persistent profile/info column in DMs,
+   not the current user's account panel or server member popouts.
+   Discord class names can change between client releases.
+   ========================================================== */
+
+:root {
+  --md-dm-profile-wallpaper: url("https://i.pinimg.com/474x/42/1c/af/421caf235023697dfc21ff56f25ec8fc.jpg");
+}
+
+/* Profile sidebar wrappers used by different Discord builds */
+[class*="userProfileSidebar"],
+[class*="user-profile-sidebar"],
+[class*="profileSidebar"],
+[class*="profile-sidebar"] {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  border-radius: 22px !important;
+  margin: 10px 10px 10px 0 !important;
+  border: 1px solid rgba(220, 220, 220, 0.12) !important;
+  background: rgba(5, 5, 5, 0.92) !important;
+  box-shadow: 0 14px 42px rgba(0, 0, 0, 0.48) !important;
+}
+
+/* Wallpaper layer */
+[class*="userProfileSidebar"]::before,
+[class*="user-profile-sidebar"]::before,
+[class*="profileSidebar"]::before,
+[class*="profile-sidebar"]::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.48) 0%,
+      rgba(0, 0, 0, 0.72) 48%,
+      rgba(0, 0, 0, 0.88) 100%
+    ),
+    var(--md-dm-profile-wallpaper) !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  filter: grayscale(1) !important;
+  opacity: 1 !important;
+}
+
+/* Keep the recipient's avatar, name, bio and buttons above the wallpaper */
+[class*="userProfileSidebar"] > *,
+[class*="user-profile-sidebar"] > *,
+[class*="profileSidebar"] > *,
+[class*="profile-sidebar"] > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Rounded inner sections/cards without changing profile popouts elsewhere */
+[class*="userProfileSidebar"] [class*="section"],
+[class*="user-profile-sidebar"] [class*="section"],
+[class*="profileSidebar"] [class*="section"],
+[class*="profile-sidebar"] [class*="section"],
+[class*="userProfileSidebar"] [class*="card"],
+[class*="user-profile-sidebar"] [class*="card"],
+[class*="profileSidebar"] [class*="card"],
+[class*="profile-sidebar"] [class*="card"] {
+  border-radius: 14px !important;
+  background-color: rgba(7, 7, 7, 0.48) !important;
+  border: 1px solid rgba(230, 230, 230, 0.08) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Avoid square corners on images and banners inside the sidebar */
+[class*="userProfileSidebar"] img,
+[class*="user-profile-sidebar"] img,
+[class*="profileSidebar"] img,
+[class*="profile-sidebar"] img {
+  border-radius: 12px;
+}
+
+
+/* ==========================================================
+   DM PROFILE COLUMN — remove the backing frame and show the
+   theme's MAIN wallpaper behind the recipient profile panel.
+   ========================================================== */
+
+/* Remove the extra Discord frame/backplate around the DM profile column */
+[class*="userProfileSidebar"],
+[class*="user-profile-sidebar"],
+[class*="profileSidebar"],
+[class*="profile-sidebar"] {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+/* The area behind the profile column uses the main theme wallpaper */
+[class*="userProfileSidebar"]::after,
+[class*="user-profile-sidebar"]::after,
+[class*="profileSidebar"]::after,
+[class*="profile-sidebar"]::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.68)),
+    var(--theme-background-image) center / cover no-repeat !important;
+  border: 0 !important;
+  border-radius: 22px !important;
+}
+
+/* Remove borders from nested wrappers that create a second outline */
+[class*="userProfileSidebar"] [class*="inner"],
+[class*="user-profile-sidebar"] [class*="inner"],
+[class*="profileSidebar"] [class*="inner"],
+[class*="profile-sidebar"] [class*="inner"] {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+/* ==========================================================
+   FIX: DM RECIPIENT PROFILE COLUMN OUTER BACKPLATE
+   Remove Discord's surrounding frame (including wrapper
+   borders/shadows) while keeping the main wallpaper visible.
+   Uses :has() to catch the wrapper around the profile panel.
+   ========================================================== */
+
+/* The profile column itself */
+:is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+) {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Discord often draws the visible frame on a parent wrapper */
+div:has(> :is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+)),
+div:has(> div > :is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+)) {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Remove pseudo-element outlines/backplates from the panel and wrapper */
+:is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+)::before,
+:is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+)::after {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Keep the wallpaper layer cleanly clipped to the actual profile panel */
+:is(
+  [class*="userProfileSidebar"],
+  [class*="user-profile-sidebar"],
+  [class*="profileSidebar"],
+  [class*="profile-sidebar"],
+  [class*="userPanelOuter"]
+) {
+  overflow: hidden !important;
+  border-radius: 22px !important;
+}
